@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CopilotDiffPersistence">
+    <option name="pendingDiffs">
+      <map>
+        <entry key="$PROJECT_DIR$/src/main/java/com/mjlyn/Zone.java">
+          <value>
+            <PendingDiffInfo>
+              <option name="filePath" value="$PROJECT_DIR$/src/main/java/com/mjlyn/Zone.java" />
+              <option name="originalContent" value="package com.mjlyn;&#10;&#10;import java.io.Serializable;&#10;&#10;public class Zone implements Serializable {&#10;    private String name;&#10;    private String description;&#10;    private&#10;&#10;    public Zone(String name, String description) {&#10;        this.name = name;&#10;        this.description = description;&#10;    }&#10;&#10;    public String getName() { return name; }&#10;    public String getDescription() { return description; }&#10;}&#10;&#10;" />
+              <option name="updatedContent" value="package com.mjlyn;&#10;&#10;import java.io.Serializable;&#10;&#10;public class Zone implements Serializable {&#10;    private String name;&#10;    private String description;&#10;    private&#10;&#10;    public Zone(String name, String description) {&#10;        this.name = name;&#10;        this.description = description;&#10;    }&#10;&#10;    public String getName() { return name; }&#10;    public String getDescription() { return description; }&#10;}" />
+            </PendingDiffInfo>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</project>

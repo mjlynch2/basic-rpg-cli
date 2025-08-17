@@ -1,0 +1,29 @@
+- name: Field
+  connected_zones:
+    - Forest
+    - Lake
+
+- name: Forest
+  connected_zones:
+    - Cave
+    - Mountain
+    - Field
+
+- name: Cave
+  connected_zones:
+    - Forest
+
+- name: Mountain
+  connected_zones:
+    - Forest
+    - Lake
+
+- name: Lake
+  connected_zones:
+    - Field
+    - Mountain
+    - Castle
+
+- name: Castle
+  connected_zones:
+    - Lake
